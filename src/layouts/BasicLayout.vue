@@ -17,7 +17,7 @@
 </template>
 
 <script setup lang="ts">
-import GlobalHeader from '@/components/icons/GlobalHeader.vue'
+import GlobalHeader from '@/components/GlobalHeader.vue'
 </script>
 
 <style scoped>
